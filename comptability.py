@@ -21,7 +21,7 @@ class Comptability:
     state = CostParams()
 
     def result(self):
-        result: float = self.state.travel.travel_distance.distance * SimulationConstants.distance_to_revenue_rate
+        result: float = self.state.fleet.distance * SimulationConstants.distance_to_revenue_rate
         result -= self.salaries + self.maintenance + self.inssurance + self.charges
 
         for x in self.loans:
